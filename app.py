@@ -4,7 +4,7 @@ import numpy as np
 import streamlit as st
 
 # アプリのタイトル
-st.title("📊 高速フーリエ変換 (FFT) & 周波数成分解析")
+st.title("高速フーリエ変換 上位20本")
 
 # 1. ファイルアップローダー（テキストファイル、TXT/CSVなどに対応）
 uploaded_file = st.file_uploader(
