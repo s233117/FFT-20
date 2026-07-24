@@ -106,7 +106,7 @@ if uploaded_file is not None:
 
         # 画像ダウンロードボタンの配置
         st.download_button(
-            label="🖼️ グラフ画像をダウンロード (PNG)",
+            label="グラフ画像をダウンロード (PNG)",
             data=img_buffer,
             file_name="fft_analysis_result.png",
             mime="image/png",
